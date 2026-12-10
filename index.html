@@ -3,72 +3,132 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Portfolio</title>
+        <title>ved jain</title>
         <link rel="stylesheet" href="styles.css" />
-        <link
-            rel="shortcut icon"
-            href="./assets/images/favicon.png"
-            type="image/x-icon"
-        />
-        <script src="script.js" defer></script>
-        <script
-            src="https://kit.fontawesome.com/e52bee4576.js"
-            crossorigin="anonymous"
-        ></script>
+        <script src="script.js" defer ></script>
     </head>
 
     <body>
-        <main>
-            <nav>
-                <a class="hover-a" href="#about">About</a>
-                <a class="hover-a" href="projects.html">Projects</a>
-            </nav>
-            <div class="about-sec" id="about">
-                <div class="canvas-cont acnt box">
-                    <div class="abt-header">About</div>
-                    <canvas id="canva" width="500" height="200"></canvas>
-                </div>
-                <div class="info">
-                    <u>
-                        <p class="sans large">Hello!</p>
-                    </u>
-                    <p class="sans small">
-                        I am ved, a student from Mumbai currently pursuing
-                        Electrical Engineering.
-                    </p>
-                    <p class="sans small">
-                        I love exploring autonomous, embedded and
-                        control systems (and anything related to robotics in
-                        general :) ).
-                    </p>
-                    <p class="sans small">
-                        I'm also a fan of math and web-design and like to work
-                        on projects that combine the two!
-                    </p>
-                    <p class="sans small">
-                        Apart from all of this, I'm also a dragon ball and
-                        Bayern Munich fan!
-                    </p>
-                </div>
-                <img src="" alt="" />
-                <div class="reach-out">
-                    <a href="https://github.com/vedjain773" target="_blank"
-                        ><i class="fa-brands fa-github hover-a"></i
-                    ></a>
-                    <a href="https://x.com/vedj773" target="_blank"
-                        ><i class="fa-brands fa-twitter hover-a"></i
-                    ></a>
-                    <a
-                        href="https://www.linkedin.com/in/ved-jain-17741b320/"
-                        target="_blank"
-                        ><i class="fa-brands fa-linkedin hover-a"></i
-                    ></a>
-                    <a href="mailto:vedjain773@gmail.com" target="_blank"
-                        ><i class="fa-solid fa-envelope hover-a"></i
-                    ></a>
-                </div>
+        <canvas id="fx" aria-hidden="true"></canvas>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+        </nav>
+        <main> 
+            <div class="about" id="about">
+                <section class="text-sec">
+                    <div class="bar">
+                        <div class="col"></div>
+                        <div class="col"></div>
+                    </div>
+                    <div class="text">About</div>
+                </section>
+                <canvas id="canva"></canvas>
+            </div>
+            <p class="desc">
+                Hello! I'm a third-year engineering student from Mumbai
+                where I spend most of my time writing code to build fast
+                and dependable software.<br><br>
+
+                Over time, that's led me to a particular interest in embedded
+                systems, operating systems, compilers and programming languages
+                in general. More recently, I've taken a liking to computer
+                graphics and GPU/shader programming.<br>
+                I'm also a part of the robotics <a href="https://sravjti.in">
+                club</a> at my college, a place I share with some of the 
+                <a href="https://sravjti.in/webring">coolest people</a>
+                I know.<br><br>
+
+                When I'm not tinkering with software, I'm usually watching or
+                playing football, or drawing characters from Dragon Ball!
+            </p>
+            <div class="contact">
+                <p class="header"><span class="bar"> </span>Say Hi!</p>
+                <div class="links">
+                    <a href="https://github.com/vedjain773">[ GitHub ↗ ]</a>
+                    <a href="https://x.com/vedj773">[ X ↗ ]</a>
+                    <a href="mailto:vedjain773@gmail.com">[ vedjain773@gmail.com ]</a>
+                </div> 
             </div>
         </main>
-
+        <div class="projects" id="projects">
+            <div class="header">
+                <span class="number">02</span>
+                <span class="name">PROJECTS</span>
+                <span class="line"></span>
+                <div class="end">
+                    <div class="square"></div>
+                    <div class="square"></div>
+                </div>
+            </div>
+            <div class="cards">
+                <a href="https://github.com/vedjain773/quark">
+                    <div class="card">
+                        <div class="ltitle">Quark</div>
+                        <div class="ldesc">
+                            A lightweight C compiler with a custom compilation pipeline
+                            targeting LLVM IR, featuring optimization and configurable 
+                            code generation
+                        </div>
+                        <div class="end"><span>[C++]</span><span>↗</span></div>
+                    </div>
+                </a>
+                <a href="https://github.com/vedjain773/gluon">
+                    <div class="card">
+                        <div class="ltitle">Gluon</div>
+                        <div class="ldesc">
+                            A C-like compiler with a custom frontend and intermediate
+                            representation, featuring a multi-stage compilation pipeline
+                            targeting RISC-V assembly
+                        </div>
+                        <div class="end"><span>[C++]</span><span>↗</span></div>
+                    </div>
+                </a>
+                <a href="https://github.com/vedjain773/helios">
+                    <div class="card">
+                        <div class="ltitle">Helios</div>
+                        <div class="ldesc">
+                            A GPU-accelerated path tracer featuring real-time scene
+                            editing, progressive rendering, and BVH-accelerated ray 
+                            tracing
+                        </div>
+                        <div class="end"><span>[C++]</span><span>↗</span></div>
+                    </div>
+                </a>
+                <a href="https://github.com/vedjain773/pi-zilla">
+                    <div class="card">
+                        <div class="ltitle">Pi-Zilla</div>
+                        <div class="ldesc">
+                            A bare-metal operating system kernel for the Raspberry Pi 3B,
+                            featuring hardware drivers, memory management, interrupt
+                            handling, and preemptive multitasking
+                        </div>
+                        <div class="end"><span>[Zig]</span><span>↗</span></div>
+                    </div>
+                </a>
+                <a href="https://github.com/vedjain773/z-fft">
+                    <div class="card">
+                        <div class="ltitle">Z-FFT</div>
+                        <div class="ldesc">
+                            A lightweight FFT library providing recursive and iterative
+                            implementations, forward and inverse transforms, and 
+                            precomputed FFT plans
+                        </div>
+                        <div class="end"><span>[Zig]</span><span>↗</span></div>
+                    </div>
+                </a>
+                <a href="https://github.com/vedjain773/tinyNN">
+                    <div class="card">
+                        <div class="ltitle">TinyNN</div>
+                        <div class="ldesc">
+                            A from-scratch neural network implementation supporting
+                            configurable architectures, customizable activation functions,
+                            and flexible training hyperparameters  
+                        </div>
+                        <div class="end"><span>[C++]</span><span>↗</span></div>
+                    </div>
+                </a>
+            </div>
+        </div>
     </body>
 </html>
