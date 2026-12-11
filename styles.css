@@ -198,6 +198,8 @@ body {
         border: 1px solid var(--black);
         position: relative;
 
+        background: var(--white);
+        
         &:hover {
             border: 1px solid var(--cerulean);
             cursor: pointer;
@@ -234,6 +236,12 @@ body {
     body {
         main {
             width: 90%;
+
+            .contact {
+                .links {
+                    flex-direction: column;
+                }
+            }
         }
     }
 
