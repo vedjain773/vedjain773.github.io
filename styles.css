@@ -29,6 +29,11 @@ body {
     background: var(--white);
     color: var(--black);
 
+    .hero {
+        min-height: fit-content;
+        background: transparent;
+    }
+
     nav {
         display: flex;
         justify-content: center;
@@ -54,7 +59,7 @@ body {
         
         display: flex;
         flex-direction: column;
-        gap: 2rem;
+        gap: 2rem; 
 
         .about {
             display: flex;
@@ -233,7 +238,7 @@ body {
 }
 
 @media only screen and (max-width: 500px) {
-    body {
+    body { 
         main {
             width: 90%;
 
@@ -250,7 +255,7 @@ body {
     }  
 }
 
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 800px) {
     #canva {
         display: none;
     }
@@ -258,4 +263,15 @@ body {
     .projects .cards {
         grid-template-columns: 1fr;
     }  
+}
+
+@media only screen and (min-width: 1200px) {
+    body {
+        .hero {
+            min-height: 100vh;
+            background: url("assets/images/eiffel.webp");
+            background-size: cover;
+            background-position: bottom right;
+        }
+    }
 }
